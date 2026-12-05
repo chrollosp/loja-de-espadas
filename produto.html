@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Fio do Destino - armas lendarias</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images">
+</head>
+<body>
+
+    <header class="topo">
+        <img id="logo-mago" src="images" alt="Ycarossauro Mago, o Alquimista Chefe">
+        <h1>O Fio do Destino</h1>
+        <p>Se entraste no Fio do Destino, é porque o teu caminho precisava exatamente do que temos aqui..</p>
+    </header>
+
+    <main class="container">
+        <a href="index.html" class="voltar">← Voltar para a loja</a>
+
+        <section class="detalhe">
+            <img id="produto-imagem" src="" alt="">
+
+            <div class="detalhe-info">
+                <span id="produto-raridade" class="raridade"></span>
+                <h2 id="produto-nome"></h2>
+                <p class="preco" id="produto-preco"></p>
+
+                <div class="abas">
+                    <button class="aba ativa" onclick="mostrarAba('descricao', this)">Descrição</button>
+                    <button class="aba" onclick="mostrarAba('ingredientes', this)">Ingredientes</button>
+                    <button class="aba" onclick="mostrarAba('efeitos', this)">Efeitos</button>
+                </div>
+
+                <p id="descricao" class="conteudo-aba"></p>
+                <p id="ingredientes" class="conteudo-aba escondido"></p>
+                <p id="efeitos" class="conteudo-aba escondido"></p>
+
+                <div class="navegacao">
+                    <button class="botao" onclick="trocarProduto(-1)">◀ Anterior</button>
+                    <button class="botao" onclick="trocarProduto(1)">Próxima ▶</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>Guilda dos Mercadores • Não fazemos reembolso após o primeiro uso.</p>
+    </footer>
+
+    <script src="produto.js"></script>
+</body>
+</html>

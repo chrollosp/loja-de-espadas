@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Fio do Destino - armas lendarias</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images">
+</head>
+<body>
+
+    <header class="topo">
+        <img id="logo-mago" src="images" alt="Ycarossauro Mago, o Alquimista Chefe">
+        <h1>O Fio do Destino</h1>
+        <p>Se entraste no Fio do Destino, é porque o teu caminho precisava exatamente do que temos aqui..</p>
+        <p class="mochila">🎒 Mochila: <span id="contador-mochila">0</span> itens</p>
+    </header>
+
+    <main class="container">
+        <h2>Estoque Disponível</h2>
+
+        <section class="vitrine">
+            <article class="card">
+                <img src="espadinha 1.png" alt="espada pouco afiada">
+                <div class="card-info">
+                    <span class="raridade comum">Comum</span>
+                    <h3>espada bonita</h3>
+                    <p>bonita mas pouco eficiente.</p>
+                    <p class="preco">20 moedas de ouro</p>
+                    <a href="produto.html?id=0" class="botao botao-secundario">Ver Detalhes</a>
+                    <button class="botao" onclick="equiparNaMochila('espada pouco afiada')">Equipar na Mochila</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="espadinha 2.jpg" alt="espada usada por um bruxo">
+                <div class="card-info">
+                    <span class="raridade raro">Raro</span>
+                    <h3>espada de aço</h3>
+                    <p>espada afiada de longo alcance.</p>
+                    <p class="preco">50 Moedas de Ouro</p>
+                    <a href="produto.html?id=1" class="botao botao-secundario">Ver Detalhes</a>
+                    <button class="botao" onclick="equiparNaMochila('espada de aço')">Equipar na Mochila</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="espadinha 3.jpg" alt="espada pesada feito para quem e forte">
+                <div class="card-info">
+                    <span class="raridade epico">Épico</span>
+                    <h3>dragon slayer</h3>
+                    <p>tem grande eficiencia contra demônios, mesmo desgatada possui um grande poder.</p>
+                    <p class="preco">150 Moedas de Ouro</p>
+                    <a href="produto.html?id=2" class="botao botao-secundario">Ver Detalhes</a>
+                    <button class="botao" onclick="equiparNaMochila('dragon slayer')">Equipar na Mochila</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <img src="espadinha 4.jpg" alt="espada de empunhadura dupla">
+                <div class="card-info">
+                    <span class="raridade lendario">Lendário</span>
+                    <h3>sol e eclipse</h3>
+                    <p>seu poder vai crescendo com o sol e dobra em um eclipse.</p>
+                    <p class="preco">500 Moedas de Ouro</p>
+                    <a href="produto.html?id=3" class="botao botao-secundario">Ver Detalhes</a>
+                    <button class="botao" onclick="equiparNaMochila('sol e eclipse')">Equipar na Mochila</button>
+                </div>
+            </article>
+        </section>
+    </main>
+    <footer class="rodape">
+        <p>Guilda dos Mercadores • Não fazemos reembolso após o primeiro uso.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
